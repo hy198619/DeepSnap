@@ -6,6 +6,14 @@ A simple Chrome extension for capturing DeepSeek conversation content.
 
 ## 更新日志 | Change Log
 
+### v1.4
+- 🎯 适配新版 DeepSeek 网页结构，恢复点击消息气泡直接选中的功能
+- ✨ 简化截图逻辑，更稳定可靠
+- 🎨 优化选中状态样式
+- Adapted to the new DeepSeek web interface, restored direct click-to-select functionality
+- Simplified screenshot logic for better reliability
+- Improved selection state styling
+
 ### v1.3
 - 修复了部分已知问题
 - Fixed some known issues

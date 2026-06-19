@@ -1,35 +1,46 @@
+/* DeepSnap — 消息选中状态样式 */
+
 .message-selected {
   position: relative;
   outline: 2px solid #4D6BFE !important;
+  outline-offset: 2px;
+  border-radius: 8px;
+  overflow: visible !important; /* 确保"已选择"标签不被裁剪 */
 }
 
 .message-selected::after {
   content: '已选择';
   position: absolute;
-  top: -20px;
-  right: 0;
+  top: -24px;
+  right: 4px;
   background: #4D6BFE;
-  color: white;
-  padding: 2px 8px;
+  color: #fff;
+  padding: 2px 10px;
   border-radius: 4px;
   font-size: 12px;
+  z-index: 10000;
+  pointer-events: none;
+  white-space: nowrap;
 }
 
+/* 截图按钮 */
 .screenshot-button {
   position: fixed;
-  bottom: 20px;
-  right: 20px;
+  bottom: 24px;
+  right: 24px;
   background: #4D6BFE;
-  color: white;
+  color: #fff;
   border: none;
-  padding: 8px 16px;
-  border-radius: 4px;
+  padding: 10px 20px;
+  border-radius: 8px;
   cursor: pointer;
   font-size: 14px;
+  font-weight: 500;
   z-index: 9999;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 2px 12px rgba(77, 107, 254, 0.3);
+  transition: background 0.15s;
 }
 
 .screenshot-button:hover {
   background: #3D5BEE;
-} 
+}
